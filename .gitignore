@@ -1,0 +1,10 @@
+# Dados baixados da internet (não versionar imagens nem parquets)
+data/raw/
+data/images/
+data/processed/manifest.csv
+
+# Ambiente e artefatos
+.venv/
+__pycache__/
+*.pyc
+*.log
